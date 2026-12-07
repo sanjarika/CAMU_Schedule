@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Timetable</title>
+
+    <link rel="stylesheet"
+    href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #c0f7f9;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #176b70;
+            border: none;
+            border-radius: 0;
+        }
+
+        .navbar-brand {
+            color: rgb(226, 217, 217) !important;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #176b70;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        .table {
+            background-color: white;
+            text-align: center;
+        }
+
+        th {
+            text-align: center;
+            padding: 12px !important;
+        }
+
+        td {
+            padding: 12px !important;
+        }
+
+        .heading {
+            background-color: #176b70 !important;
+            color: white !important;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .time {
+            background-color: #d6eeee;
+            color: #0f4c52;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .free {
+            background-color: #ffe1df;
+            color: #b23a36;
+        }
+
+        .lunch {
+            background-color: #d8f0df;
+            color: #287443;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #176b70;
+            color: white;
+            padding: 15px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-inverse">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#">
+                    MY COLLEGE TIMETABLE
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+
+        <h2 class="text-center">
+            WEEKLY TIME TABLE - SANJARIKA V
+        </h2>
+
+        <br>
+
+        <!-- Timetable -->
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-striped table-hover">
+
+                <tr class="heading">
+                    <th>DAY / TIME</th>
+                    <th>MONDAY</th>
+                    <th>TUESDAY</th>
+                    <th>WEDNESDAY</th>
+                    <th>THURSDAY</th>
+                    <th>FRIDAY</th>
+                    <th>SATURDAY</th>
+                </tr>
+
+                <tr>
+                    <th class="time">8.00am TO 9.30am</th>
+                    <td>FWAD</td>
+                    <td>COMMUNICATIVE ENGLISH</td>
+                    <td>DE</td>
+                    <td>FWAD</td>
+                    <td class="free">FREE SLOT</td>
+                    <td>DE</td>
+                </tr>
+
+                <tr>
+                    <th class="time">9.45am TO 11.15am</th>
+                    <td>EDM</td>
+                    <td>COMMUNICATIVE ENGLISH</td>
+                    <td class="free">FREE SLOT</td>
+                    <td>EDM</td>
+                    <td class="free">FREE SLOT</td>
+                    <td>CAL</td>
+                </tr>
+
+                <tr>
+                    <th class="time">11.30am TO 1.00pm</th>
+                    <td colspan="6" class="lunch">
+                        LUNCH
+                    </td>
+                </tr>
+
+                <tr>
+                    <th class="time">1.15pm TO 2.45pm</th>
+                    <td class="free">FREE SLOT</td>
+                    <td>CAL</td>
+                    <td>MENTOR MEET</td>
+                    <td>CDS</td>
+                    <td class="free">FREE SLOT</td>
+                    <td class="free">FREE SLOT</td>
+                </tr>
+
+                <tr>
+                    <th class="time">3.00pm TO 4.30pm</th>
+                    <td class="free">FREE SLOT</td>
+                    <td>FWAD</td>
+                    <td>PP</td>
+                    <td class="free">FREE SLOT</td>
+                    <td>PP</td>
+                    <td>PP</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <br>
+
+        <!-- Subject Details -->
+        <h2 class="text-center">SUBJECT DETAILS</h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-striped table-hover">
+
+                <tr class="heading">
+                    <th>S. NO.</th>
+                    <th>SUBJECT CODE</th>
+                    <th>SUBJECT NAME</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>-</td>
+                    <td>Fundamentals of Web Applications (FWAD)</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>-</td>
+                    <td>Engineering Design and Modeling (EDM)</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>-</td>
+                    <td>Communicative English</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>-</td>
+                    <td>Calculus and Matrix Algebra (CAL)</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>-</td>
+                    <td>Digital Electronics (DE)</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>-</td>
+                    <td>Python Programming (PP)</td>
+                </tr>
+
+                <tr>
+                    <td>7</td>
+                    <td>-</td>
+                    <td>Career Development Skills (CDS)</td>
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td>-</td>
+                    <td>Mentor Meet</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <p>Designed by Sanjarika V</p>
+        <p>B.E. Computer Science and Engineering</p>
+    </footer>
+
+</body>
+</html>
+
